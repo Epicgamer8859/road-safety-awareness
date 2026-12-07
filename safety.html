@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Driving Safety - Road Safety Awareness</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Road Safety Awareness</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="rules.html">Traffic Rules</a>
+      <a href="signs.html">Road Signs</a><a class="active" href="safety.html">Driving Safety</a><a href="quiz.html">Quiz</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="page-title">
+      <h1>Driving Safety</h1>
+      <p>Check a few things before starting a journey and drive carefully.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Before starting your journey</h2>
+      <p>Select each item after checking it.</p>
+      <div class="checklist-box">
+        <label><input type="checkbox" class="safety-check"> I am wearing a helmet or seat belt.</label>
+        <label><input type="checkbox" class="safety-check"> The brakes, tyres and lights are working.</label>
+        <label><input type="checkbox" class="safety-check"> The mirrors are adjusted properly.</label>
+        <label><input type="checkbox" class="safety-check"> I will not use my phone while driving.</label>
+        <label><input type="checkbox" class="safety-check"> I am not tired or under the influence of alcohol.</label>
+        <div class="progress-area">
+          <p id="check-progress">0 of 5 items checked</p>
+          <div class="progress-track"><div id="check-progress-bar"></div></div>
+          <p id="check-message" class="small-note" aria-live="polite">Complete the checklist.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Other safety tips</h2>
+      <ul>
+        <li>Keep a safe distance from the vehicle in front.</li>
+        <li>Reduce speed when it is raining or visibility is low.</li>
+        <li>Take a break during a long journey.</li>
+        <li>Never drive after drinking alcohol.</li>
+        <li>Follow the road signs and lane markings.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>Road Safety Awareness Project | Web Technology Lab</p></footer>
+</body>
+</html>

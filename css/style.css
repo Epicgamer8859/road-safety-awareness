@@ -1,0 +1,432 @@
+/* Main style sheet for the Road Safety Awareness website */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+.site-header {
+  background-color: #173653;
+  color: white;
+  padding: 14px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 2px;
+  font-size: 14px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  text-decoration: underline;
+  color: #d8eaff;
+}
+
+.menu-toggle {
+  display: none;
+  background: white;
+  color: #173653;
+  border: 1px solid white;
+  border-radius: 4px;
+  padding: 7px 10px;
+}
+
+.home-intro {
+  background-color: #eaf2f8;
+  padding: 55px 8%;
+  text-align: center;
+}
+
+.home-intro h1 {
+  color: #173653;
+  font-size: 38px;
+  margin: 5px 0 12px;
+}
+
+.home-intro p {
+  max-width: 720px;
+  margin: 10px auto 18px;
+}
+
+.small-heading {
+  color: #365f7f;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #1d5c8b;
+  color: white;
+  border: 1px solid #1d5c8b;
+  border-radius: 4px;
+  padding: 9px 15px;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 4px 3px;
+}
+
+.button:hover {
+  background-color: #143f60;
+}
+
+.button-light {
+  background-color: white;
+  color: #1d5c8b;
+}
+
+.button-light:hover {
+  background-color: #f0f4f7;
+  color: #143f60;
+}
+
+.page-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px 25px 55px;
+}
+
+.page-title {
+  background-color: #eaf2f8;
+  border-left: 5px solid #1d5c8b;
+  padding: 22px 25px;
+  margin: 15px 0 25px;
+}
+
+.page-title h1 {
+  color: #173653;
+  margin: 0 0 5px;
+  font-size: 30px;
+}
+
+.page-title p {
+  margin: 0;
+}
+
+.content-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 28px 5%;
+}
+
+.content-section h2 {
+  color: #173653;
+  font-size: 23px;
+  margin: 0 0 15px;
+}
+
+.card-row {
+  display: flex;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.info-card {
+  flex: 1;
+  border: 1px solid #cbd6df;
+  padding: 18px;
+  background-color: #fff;
+}
+
+.info-card h3 {
+  color: #173653;
+  margin-top: 0;
+}
+
+.info-card p {
+  min-height: 55px;
+}
+
+.info-card a {
+  color: #1d5c8b;
+  font-weight: bold;
+}
+
+.notice {
+  max-width: 900px;
+  margin: 10px auto 40px;
+  padding: 18px 25px;
+  background-color: #f3f5f6;
+  border-left: 4px solid #e0a52b;
+}
+
+.notice h2 {
+  color: #173653;
+  margin: 0 0 5px;
+}
+
+.notice p {
+  margin: 0;
+}
+
+.rule-list li {
+  margin-bottom: 14px;
+  padding-left: 5px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #bfcbd4;
+  padding: 11px;
+  text-align: left;
+}
+
+th {
+  background-color: #eaf2f8;
+  color: #173653;
+}
+
+.sample-sign {
+  width: 75px;
+  height: 75px;
+  margin: 12px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.warning-sign {
+  background-color: #f8d55d;
+  border: 3px solid #333;
+  transform: rotate(45deg);
+  width: 58px;
+  height: 58px;
+  margin: 20px 10px 25px;
+}
+
+.warning-sign::first-letter {
+  transform: rotate(-45deg);
+}
+
+.mandatory-sign {
+  background-color: #cf3434;
+  color: white;
+  border: 4px solid white;
+  outline: 2px solid #cf3434;
+  border-radius: 50%;
+  font-size: 12px;
+}
+
+.informatory-sign {
+  background-color: #2671a6;
+  color: white;
+  border: 3px solid #1b4d70;
+}
+
+.sign-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sign-example {
+  width: calc(50% - 6px);
+  border: 1px solid #cbd6df;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sign-example h3 {
+  margin: 0 0 4px;
+  color: #173653;
+}
+
+.sign-example p {
+  margin: 0;
+}
+
+.round-sign {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+  background-color: white;
+}
+
+.stop-example, .no-horn-example {
+  border: 5px solid #cf3434;
+  color: #cf3434;
+}
+
+.speed-example {
+  border: 5px solid #cf3434;
+  color: #222;
+}
+
+.hospital-example {
+  border: 4px solid #2671a6;
+  color: #2671a6;
+}
+
+.checklist-box {
+  border: 1px solid #cbd6df;
+  padding: 20px;
+  max-width: 700px;
+}
+
+.checklist-box label {
+  display: block;
+  margin: 13px 0;
+}
+
+.checklist-box input {
+  margin-right: 8px;
+  accent-color: #1d5c8b;
+}
+
+.progress-area {
+  margin-top: 20px;
+  background-color: #f3f5f6;
+  padding: 12px;
+}
+
+.progress-area p {
+  margin: 0 0 8px;
+}
+
+.progress-track {
+  height: 12px;
+  background-color: #d6dce1;
+}
+
+#check-progress-bar {
+  height: 12px;
+  width: 0;
+  background-color: #42845c;
+}
+
+.small-note {
+  font-size: 13px;
+}
+
+.quiz-form {
+  border: 1px solid #cbd6df;
+  padding: 20px;
+}
+
+.question {
+  border: 0;
+  border-bottom: 1px solid #d8dfe4;
+  padding: 15px 0;
+  margin: 0;
+}
+
+.question legend {
+  color: #173653;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.question label {
+  display: block;
+  margin: 7px 0;
+}
+
+.question input {
+  accent-color: #1d5c8b;
+}
+
+.form-error {
+  color: #b32626;
+  min-height: 20px;
+  font-weight: bold;
+}
+
+.result-box {
+  background-color: #edf6ef;
+  border: 1px solid #b9d9c0;
+  padding: 18px;
+  margin-top: 15px;
+}
+
+.result-box h2 {
+  color: #235b35;
+  margin-top: 0;
+}
+
+.site-footer {
+  background-color: #173653;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    align-items: center;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 5px;
+    padding-top: 12px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .card-row {
+    flex-direction: column;
+  }
+
+  .sign-example {
+    width: 100%;
+  }
+
+  .home-intro h1 {
+    font-size: 30px;
+  }
+}

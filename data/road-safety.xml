@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<roadSafety>
+  <trafficRules>
+    <rule id="1">
+      <name>Wear a helmet</name>
+      <details>Two-wheeler riders should wear a helmet.</details>
+    </rule>
+    <rule id="2">
+      <name>Use a seat belt</name>
+      <details>Car passengers should use a seat belt.</details>
+    </rule>
+    <rule id="3">
+      <name>Follow traffic lights</name>
+      <details>Stop at a red light and follow the signal.</details>
+    </rule>
+  </trafficRules>
+  <roadSigns>
+    <sign type="warning">
+      <name>School ahead</name>
+      <details>Drive slowly and watch for children.</details>
+    </sign>
+    <sign type="mandatory">
+      <name>Stop</name>
+      <details>Bring the vehicle to a complete stop.</details>
+    </sign>
+    <sign type="informatory">
+      <name>Hospital</name>
+      <details>Shows the location of a hospital.</details>
+    </sign>
+  </roadSigns>
+</roadSafety>
